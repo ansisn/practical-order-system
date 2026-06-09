@@ -1,0 +1,8 @@
+[profile.default]
+src = "src"
+test = "test"
+out = "out"
+libs = ["lib", "../my-first-foundry/lib", "../my-first-foundry/node_modules"]
+optimizer = true
+optimizer_runs = 200
+via_ir = true
